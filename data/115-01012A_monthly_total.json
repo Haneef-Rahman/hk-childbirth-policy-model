@@ -1,0 +1,932 @@
+[
+  {
+    "SEX": "",
+    "SEXDesc": "Total",
+    "freq": "M",
+    "period": "201901",
+    "sv": "BIRTH",
+    "svDesc": "Number",
+    "figure": 4610,
+    "sd_value": ""
+  },
+  {
+    "SEX": "",
+    "SEXDesc": "Total",
+    "freq": "M",
+    "period": "201910",
+    "sv": "BIRTH",
+    "svDesc": "Number",
+    "figure": 4733,
+    "sd_value": ""
+  },
+  {
+    "SEX": "",
+    "SEXDesc": "Total",
+    "freq": "M",
+    "period": "201911",
+    "sv": "BIRTH",
+    "svDesc": "Number",
+    "figure": 4523,
+    "sd_value": ""
+  },
+  {
+    "SEX": "",
+    "SEXDesc": "Total",
+    "freq": "M",
+    "period": "201912",
+    "sv": "BIRTH",
+    "svDesc": "Number",
+    "figure": 4521,
+    "sd_value": ""
+  },
+  {
+    "SEX": "",
+    "SEXDesc": "Total",
+    "freq": "M",
+    "period": "201902",
+    "sv": "BIRTH",
+    "svDesc": "Number",
+    "figure": 3950,
+    "sd_value": ""
+  },
+  {
+    "SEX": "",
+    "SEXDesc": "Total",
+    "freq": "M",
+    "period": "201903",
+    "sv": "BIRTH",
+    "svDesc": "Number",
+    "figure": 4502,
+    "sd_value": ""
+  },
+  {
+    "SEX": "",
+    "SEXDesc": "Total",
+    "freq": "M",
+    "period": "201904",
+    "sv": "BIRTH",
+    "svDesc": "Number",
+    "figure": 4326,
+    "sd_value": ""
+  },
+  {
+    "SEX": "",
+    "SEXDesc": "Total",
+    "freq": "M",
+    "period": "201905",
+    "sv": "BIRTH",
+    "svDesc": "Number",
+    "figure": 4327,
+    "sd_value": ""
+  },
+  {
+    "SEX": "",
+    "SEXDesc": "Total",
+    "freq": "M",
+    "period": "201906",
+    "sv": "BIRTH",
+    "svDesc": "Number",
+    "figure": 4175,
+    "sd_value": ""
+  },
+  {
+    "SEX": "",
+    "SEXDesc": "Total",
+    "freq": "M",
+    "period": "201907",
+    "sv": "BIRTH",
+    "svDesc": "Number",
+    "figure": 4226,
+    "sd_value": ""
+  },
+  {
+    "SEX": "",
+    "SEXDesc": "Total",
+    "freq": "M",
+    "period": "201908",
+    "sv": "BIRTH",
+    "svDesc": "Number",
+    "figure": 4329,
+    "sd_value": ""
+  },
+  {
+    "SEX": "",
+    "SEXDesc": "Total",
+    "freq": "M",
+    "period": "201909",
+    "sv": "BIRTH",
+    "svDesc": "Number",
+    "figure": 4634,
+    "sd_value": ""
+  },
+  {
+    "SEX": "",
+    "SEXDesc": "Total",
+    "freq": "M",
+    "period": "202001",
+    "sv": "BIRTH",
+    "svDesc": "Number",
+    "figure": 4525,
+    "sd_value": ""
+  },
+  {
+    "SEX": "",
+    "SEXDesc": "Total",
+    "freq": "M",
+    "period": "202010",
+    "sv": "BIRTH",
+    "svDesc": "Number",
+    "figure": 3479,
+    "sd_value": ""
+  },
+  {
+    "SEX": "",
+    "SEXDesc": "Total",
+    "freq": "M",
+    "period": "202011",
+    "sv": "BIRTH",
+    "svDesc": "Number",
+    "figure": 3182,
+    "sd_value": ""
+  },
+  {
+    "SEX": "",
+    "SEXDesc": "Total",
+    "freq": "M",
+    "period": "202012",
+    "sv": "BIRTH",
+    "svDesc": "Number",
+    "figure": 3216,
+    "sd_value": ""
+  },
+  {
+    "SEX": "",
+    "SEXDesc": "Total",
+    "freq": "M",
+    "period": "202002",
+    "sv": "BIRTH",
+    "svDesc": "Number",
+    "figure": 3816,
+    "sd_value": ""
+  },
+  {
+    "SEX": "",
+    "SEXDesc": "Total",
+    "freq": "M",
+    "period": "202003",
+    "sv": "BIRTH",
+    "svDesc": "Number",
+    "figure": 3864,
+    "sd_value": ""
+  },
+  {
+    "SEX": "",
+    "SEXDesc": "Total",
+    "freq": "M",
+    "period": "202004",
+    "sv": "BIRTH",
+    "svDesc": "Number",
+    "figure": 3504,
+    "sd_value": ""
+  },
+  {
+    "SEX": "",
+    "SEXDesc": "Total",
+    "freq": "M",
+    "period": "202005",
+    "sv": "BIRTH",
+    "svDesc": "Number",
+    "figure": 3495,
+    "sd_value": ""
+  },
+  {
+    "SEX": "",
+    "SEXDesc": "Total",
+    "freq": "M",
+    "period": "202006",
+    "sv": "BIRTH",
+    "svDesc": "Number",
+    "figure": 3375,
+    "sd_value": ""
+  },
+  {
+    "SEX": "",
+    "SEXDesc": "Total",
+    "freq": "M",
+    "period": "202007",
+    "sv": "BIRTH",
+    "svDesc": "Number",
+    "figure": 3409,
+    "sd_value": ""
+  },
+  {
+    "SEX": "",
+    "SEXDesc": "Total",
+    "freq": "M",
+    "period": "202008",
+    "sv": "BIRTH",
+    "svDesc": "Number",
+    "figure": 3546,
+    "sd_value": ""
+  },
+  {
+    "SEX": "",
+    "SEXDesc": "Total",
+    "freq": "M",
+    "period": "202009",
+    "sv": "BIRTH",
+    "svDesc": "Number",
+    "figure": 3620,
+    "sd_value": ""
+  },
+  {
+    "SEX": "",
+    "SEXDesc": "Total",
+    "freq": "M",
+    "period": "202101",
+    "sv": "BIRTH",
+    "svDesc": "Number",
+    "figure": 3260,
+    "sd_value": ""
+  },
+  {
+    "SEX": "",
+    "SEXDesc": "Total",
+    "freq": "M",
+    "period": "202110",
+    "sv": "BIRTH",
+    "svDesc": "Number",
+    "figure": 3246,
+    "sd_value": ""
+  },
+  {
+    "SEX": "",
+    "SEXDesc": "Total",
+    "freq": "M",
+    "period": "202111",
+    "sv": "BIRTH",
+    "svDesc": "Number",
+    "figure": 3214,
+    "sd_value": ""
+  },
+  {
+    "SEX": "",
+    "SEXDesc": "Total",
+    "freq": "M",
+    "period": "202112",
+    "sv": "BIRTH",
+    "svDesc": "Number",
+    "figure": 3094,
+    "sd_value": ""
+  },
+  {
+    "SEX": "",
+    "SEXDesc": "Total",
+    "freq": "M",
+    "period": "202102",
+    "sv": "BIRTH",
+    "svDesc": "Number",
+    "figure": 2882,
+    "sd_value": ""
+  },
+  {
+    "SEX": "",
+    "SEXDesc": "Total",
+    "freq": "M",
+    "period": "202103",
+    "sv": "BIRTH",
+    "svDesc": "Number",
+    "figure": 3262,
+    "sd_value": ""
+  },
+  {
+    "SEX": "",
+    "SEXDesc": "Total",
+    "freq": "M",
+    "period": "202104",
+    "sv": "BIRTH",
+    "svDesc": "Number",
+    "figure": 2832,
+    "sd_value": ""
+  },
+  {
+    "SEX": "",
+    "SEXDesc": "Total",
+    "freq": "M",
+    "period": "202105",
+    "sv": "BIRTH",
+    "svDesc": "Number",
+    "figure": 2864,
+    "sd_value": ""
+  },
+  {
+    "SEX": "",
+    "SEXDesc": "Total",
+    "freq": "M",
+    "period": "202106",
+    "sv": "BIRTH",
+    "svDesc": "Number",
+    "figure": 3001,
+    "sd_value": ""
+  },
+  {
+    "SEX": "",
+    "SEXDesc": "Total",
+    "freq": "M",
+    "period": "202107",
+    "sv": "BIRTH",
+    "svDesc": "Number",
+    "figure": 3044,
+    "sd_value": ""
+  },
+  {
+    "SEX": "",
+    "SEXDesc": "Total",
+    "freq": "M",
+    "period": "202108",
+    "sv": "BIRTH",
+    "svDesc": "Number",
+    "figure": 3072,
+    "sd_value": ""
+  },
+  {
+    "SEX": "",
+    "SEXDesc": "Total",
+    "freq": "M",
+    "period": "202109",
+    "sv": "BIRTH",
+    "svDesc": "Number",
+    "figure": 3182,
+    "sd_value": ""
+  },
+  {
+    "SEX": "",
+    "SEXDesc": "Total",
+    "freq": "M",
+    "period": "202201",
+    "sv": "BIRTH",
+    "svDesc": "Number",
+    "figure": 3030,
+    "sd_value": ""
+  },
+  {
+    "SEX": "",
+    "SEXDesc": "Total",
+    "freq": "M",
+    "period": "202210",
+    "sv": "BIRTH",
+    "svDesc": "Number",
+    "figure": 2902,
+    "sd_value": ""
+  },
+  {
+    "SEX": "",
+    "SEXDesc": "Total",
+    "freq": "M",
+    "period": "202211",
+    "sv": "BIRTH",
+    "svDesc": "Number",
+    "figure": 2275,
+    "sd_value": ""
+  },
+  {
+    "SEX": "",
+    "SEXDesc": "Total",
+    "freq": "M",
+    "period": "202212",
+    "sv": "BIRTH",
+    "svDesc": "Number",
+    "figure": 2501,
+    "sd_value": ""
+  },
+  {
+    "SEX": "",
+    "SEXDesc": "Total",
+    "freq": "M",
+    "period": "202202",
+    "sv": "BIRTH",
+    "svDesc": "Number",
+    "figure": 2674,
+    "sd_value": ""
+  },
+  {
+    "SEX": "",
+    "SEXDesc": "Total",
+    "freq": "M",
+    "period": "202203",
+    "sv": "BIRTH",
+    "svDesc": "Number",
+    "figure": 2804,
+    "sd_value": ""
+  },
+  {
+    "SEX": "",
+    "SEXDesc": "Total",
+    "freq": "M",
+    "period": "202204",
+    "sv": "BIRTH",
+    "svDesc": "Number",
+    "figure": 2430,
+    "sd_value": ""
+  },
+  {
+    "SEX": "",
+    "SEXDesc": "Total",
+    "freq": "M",
+    "period": "202205",
+    "sv": "BIRTH",
+    "svDesc": "Number",
+    "figure": 2548,
+    "sd_value": ""
+  },
+  {
+    "SEX": "",
+    "SEXDesc": "Total",
+    "freq": "M",
+    "period": "202206",
+    "sv": "BIRTH",
+    "svDesc": "Number",
+    "figure": 2687,
+    "sd_value": ""
+  },
+  {
+    "SEX": "",
+    "SEXDesc": "Total",
+    "freq": "M",
+    "period": "202207",
+    "sv": "BIRTH",
+    "svDesc": "Number",
+    "figure": 2693,
+    "sd_value": ""
+  },
+  {
+    "SEX": "",
+    "SEXDesc": "Total",
+    "freq": "M",
+    "period": "202208",
+    "sv": "BIRTH",
+    "svDesc": "Number",
+    "figure": 2887,
+    "sd_value": ""
+  },
+  {
+    "SEX": "",
+    "SEXDesc": "Total",
+    "freq": "M",
+    "period": "202209",
+    "sv": "BIRTH",
+    "svDesc": "Number",
+    "figure": 3070,
+    "sd_value": ""
+  },
+  {
+    "SEX": "",
+    "SEXDesc": "Total",
+    "freq": "M",
+    "period": "202301",
+    "sv": "BIRTH",
+    "svDesc": "Number",
+    "figure": 2897,
+    "sd_value": ""
+  },
+  {
+    "SEX": "",
+    "SEXDesc": "Total",
+    "freq": "M",
+    "period": "202310",
+    "sv": "BIRTH",
+    "svDesc": "Number",
+    "figure": 3017,
+    "sd_value": ""
+  },
+  {
+    "SEX": "",
+    "SEXDesc": "Total",
+    "freq": "M",
+    "period": "202311",
+    "sv": "BIRTH",
+    "svDesc": "Number",
+    "figure": 2889,
+    "sd_value": ""
+  },
+  {
+    "SEX": "",
+    "SEXDesc": "Total",
+    "freq": "M",
+    "period": "202312",
+    "sv": "BIRTH",
+    "svDesc": "Number",
+    "figure": 2911,
+    "sd_value": ""
+  },
+  {
+    "SEX": "",
+    "SEXDesc": "Total",
+    "freq": "M",
+    "period": "202302",
+    "sv": "BIRTH",
+    "svDesc": "Number",
+    "figure": 2594,
+    "sd_value": ""
+  },
+  {
+    "SEX": "",
+    "SEXDesc": "Total",
+    "freq": "M",
+    "period": "202303",
+    "sv": "BIRTH",
+    "svDesc": "Number",
+    "figure": 2879,
+    "sd_value": ""
+  },
+  {
+    "SEX": "",
+    "SEXDesc": "Total",
+    "freq": "M",
+    "period": "202304",
+    "sv": "BIRTH",
+    "svDesc": "Number",
+    "figure": 2558,
+    "sd_value": ""
+  },
+  {
+    "SEX": "",
+    "SEXDesc": "Total",
+    "freq": "M",
+    "period": "202305",
+    "sv": "BIRTH",
+    "svDesc": "Number",
+    "figure": 2635,
+    "sd_value": ""
+  },
+  {
+    "SEX": "",
+    "SEXDesc": "Total",
+    "freq": "M",
+    "period": "202306",
+    "sv": "BIRTH",
+    "svDesc": "Number",
+    "figure": 2704,
+    "sd_value": ""
+  },
+  {
+    "SEX": "",
+    "SEXDesc": "Total",
+    "freq": "M",
+    "period": "202307",
+    "sv": "BIRTH",
+    "svDesc": "Number",
+    "figure": 2631,
+    "sd_value": ""
+  },
+  {
+    "SEX": "",
+    "SEXDesc": "Total",
+    "freq": "M",
+    "period": "202308",
+    "sv": "BIRTH",
+    "svDesc": "Number",
+    "figure": 2761,
+    "sd_value": ""
+  },
+  {
+    "SEX": "",
+    "SEXDesc": "Total",
+    "freq": "M",
+    "period": "202309",
+    "sv": "BIRTH",
+    "svDesc": "Number",
+    "figure": 2756,
+    "sd_value": ""
+  },
+  {
+    "SEX": "",
+    "SEXDesc": "Total",
+    "freq": "M",
+    "period": "202401",
+    "sv": "BIRTH",
+    "svDesc": "Number",
+    "figure": 2924,
+    "sd_value": ""
+  },
+  {
+    "SEX": "",
+    "SEXDesc": "Total",
+    "freq": "M",
+    "period": "202410",
+    "sv": "BIRTH",
+    "svDesc": "Number",
+    "figure": 3393,
+    "sd_value": ""
+  },
+  {
+    "SEX": "",
+    "SEXDesc": "Total",
+    "freq": "M",
+    "period": "202411",
+    "sv": "BIRTH",
+    "svDesc": "Number",
+    "figure": 3359,
+    "sd_value": ""
+  },
+  {
+    "SEX": "",
+    "SEXDesc": "Total",
+    "freq": "M",
+    "period": "202412",
+    "sv": "BIRTH",
+    "svDesc": "Number",
+    "figure": 3284,
+    "sd_value": ""
+  },
+  {
+    "SEX": "",
+    "SEXDesc": "Total",
+    "freq": "M",
+    "period": "202402",
+    "sv": "BIRTH",
+    "svDesc": "Number",
+    "figure": 2667,
+    "sd_value": ""
+  },
+  {
+    "SEX": "",
+    "SEXDesc": "Total",
+    "freq": "M",
+    "period": "202403",
+    "sv": "BIRTH",
+    "svDesc": "Number",
+    "figure": 3055,
+    "sd_value": ""
+  },
+  {
+    "SEX": "",
+    "SEXDesc": "Total",
+    "freq": "M",
+    "period": "202404",
+    "sv": "BIRTH",
+    "svDesc": "Number",
+    "figure": 2962,
+    "sd_value": ""
+  },
+  {
+    "SEX": "",
+    "SEXDesc": "Total",
+    "freq": "M",
+    "period": "202405",
+    "sv": "BIRTH",
+    "svDesc": "Number",
+    "figure": 2969,
+    "sd_value": ""
+  },
+  {
+    "SEX": "",
+    "SEXDesc": "Total",
+    "freq": "M",
+    "period": "202406",
+    "sv": "BIRTH",
+    "svDesc": "Number",
+    "figure": 2757,
+    "sd_value": ""
+  },
+  {
+    "SEX": "",
+    "SEXDesc": "Total",
+    "freq": "M",
+    "period": "202407",
+    "sv": "BIRTH",
+    "svDesc": "Number",
+    "figure": 2856,
+    "sd_value": ""
+  },
+  {
+    "SEX": "",
+    "SEXDesc": "Total",
+    "freq": "M",
+    "period": "202408",
+    "sv": "BIRTH",
+    "svDesc": "Number",
+    "figure": 3149,
+    "sd_value": ""
+  },
+  {
+    "SEX": "",
+    "SEXDesc": "Total",
+    "freq": "M",
+    "period": "202409",
+    "sv": "BIRTH",
+    "svDesc": "Number",
+    "figure": 3348,
+    "sd_value": ""
+  },
+  {
+    "SEX": "",
+    "SEXDesc": "Total",
+    "freq": "M",
+    "period": "202501",
+    "sv": "BIRTH",
+    "svDesc": "Number",
+    "figure": 3138,
+    "sd_value": ""
+  },
+  {
+    "SEX": "",
+    "SEXDesc": "Total",
+    "freq": "M",
+    "period": "202510",
+    "sv": "BIRTH",
+    "svDesc": "Number",
+    "figure": 2689,
+    "sd_value": ""
+  },
+  {
+    "SEX": "",
+    "SEXDesc": "Total",
+    "freq": "M",
+    "period": "202511",
+    "sv": "BIRTH",
+    "svDesc": "Number",
+    "figure": 2530,
+    "sd_value": ""
+  },
+  {
+    "SEX": "",
+    "SEXDesc": "Total",
+    "freq": "M",
+    "period": "202512",
+    "sv": "BIRTH",
+    "svDesc": "Number",
+    "figure": 2449,
+    "sd_value": ""
+  },
+  {
+    "SEX": "",
+    "SEXDesc": "Total",
+    "freq": "M",
+    "period": "202502",
+    "sv": "BIRTH",
+    "svDesc": "Number",
+    "figure": 2548,
+    "sd_value": ""
+  },
+  {
+    "SEX": "",
+    "SEXDesc": "Total",
+    "freq": "M",
+    "period": "202503",
+    "sv": "BIRTH",
+    "svDesc": "Number",
+    "figure": 2619,
+    "sd_value": ""
+  },
+  {
+    "SEX": "",
+    "SEXDesc": "Total",
+    "freq": "M",
+    "period": "202504",
+    "sv": "BIRTH",
+    "svDesc": "Number",
+    "figure": 2568,
+    "sd_value": ""
+  },
+  {
+    "SEX": "",
+    "SEXDesc": "Total",
+    "freq": "M",
+    "period": "202505",
+    "sv": "BIRTH",
+    "svDesc": "Number",
+    "figure": 2458,
+    "sd_value": ""
+  },
+  {
+    "SEX": "",
+    "SEXDesc": "Total",
+    "freq": "M",
+    "period": "202506",
+    "sv": "BIRTH",
+    "svDesc": "Number",
+    "figure": 2482,
+    "sd_value": ""
+  },
+  {
+    "SEX": "",
+    "SEXDesc": "Total",
+    "freq": "M",
+    "period": "202507",
+    "sv": "BIRTH",
+    "svDesc": "Number",
+    "figure": 2522,
+    "sd_value": ""
+  },
+  {
+    "SEX": "",
+    "SEXDesc": "Total",
+    "freq": "M",
+    "period": "202508",
+    "sv": "BIRTH",
+    "svDesc": "Number",
+    "figure": 2488,
+    "sd_value": ""
+  },
+  {
+    "SEX": "",
+    "SEXDesc": "Total",
+    "freq": "M",
+    "period": "202509",
+    "sv": "BIRTH",
+    "svDesc": "Number",
+    "figure": 2562,
+    "sd_value": ""
+  },
+  {
+    "SEX": "",
+    "SEXDesc": "Total",
+    "freq": "M",
+    "period": "202601",
+    "sv": "BIRTH",
+    "svDesc": "Number",
+    "figure": 2585,
+    "sd_value": "p"
+  },
+  {
+    "SEX": "",
+    "SEXDesc": "Total",
+    "freq": "M",
+    "period": "202602",
+    "sv": "BIRTH",
+    "svDesc": "Number",
+    "figure": 2358,
+    "sd_value": "p"
+  },
+  {
+    "SEX": "",
+    "SEXDesc": "Total",
+    "freq": "M",
+    "period": "202603",
+    "sv": "BIRTH",
+    "svDesc": "Number",
+    "figure": 2498,
+    "sd_value": "p"
+  },
+  {
+    "SEX": "",
+    "SEXDesc": "Total",
+    "freq": "M",
+    "period": "202604",
+    "sv": "BIRTH",
+    "svDesc": "Number",
+    "figure": 2411,
+    "sd_value": "p"
+  },
+  {
+    "SEX": "",
+    "SEXDesc": "Total",
+    "freq": "M",
+    "period": "202605",
+    "sv": "BIRTH",
+    "svDesc": "Number",
+    "figure": 2341,
+    "sd_value": "p"
+  },
+  {
+    "SEX": "",
+    "SEXDesc": "Total",
+    "freq": "M",
+    "period": "202606",
+    "sv": "BIRTH",
+    "svDesc": "Number",
+    "figure": 2276,
+    "sd_value": "p"
+  },
+  {
+    "SEX": "",
+    "SEXDesc": "Total",
+    "freq": "M",
+    "period": "202607",
+    "sv": "BIRTH",
+    "svDesc": "Number",
+    "figure": 2341,
+    "sd_value": "p"
+  },
+  {
+    "SEX": "",
+    "SEXDesc": "Total",
+    "freq": "M",
+    "period": "202608",
+    "sv": "BIRTH",
+    "svDesc": "Number",
+    "figure": 2376,
+    "sd_value": "p"
+  },
+  {
+    "SEX": "",
+    "SEXDesc": "Total",
+    "freq": "M",
+    "period": "202609",
+    "sv": "BIRTH",
+    "svDesc": "Number",
+    "figure": 2613,
+    "sd_value": "p"
+  }
+]

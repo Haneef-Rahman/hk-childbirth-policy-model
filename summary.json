@@ -1,0 +1,15 @@
+{
+  "observed": 64396,
+  "benchmark": 58623,
+  "gap": 5773,
+  "ratio": 0.0984777554905012,
+  "base": 27873,
+  "delta": 174,
+  "with_update": 28047,
+  "opening": 7527607,
+  "deaths": 50100,
+  "migration": 39800,
+  "end": 7545354,
+  "backtest_MAPE": 0.07168501325680272,
+  "bridge_births": 14457
+}
